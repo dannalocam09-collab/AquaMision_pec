@@ -1,0 +1,189 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #061b40, #087cae, #35c6d9);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.contenedor {
+    width: 95%;
+    max-width: 1000px;
+    text-align: center;
+    padding: 25px;
+    background: rgba(0, 20, 50, 0.75);
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0, 225, 255, 0.4);
+}
+
+h1 {
+    font-size: 42px;
+    color: #69edff;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    margin-bottom: 20px;
+    color: #d6faff;
+}
+
+.informacion {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.informacion div {
+    background: #075b88;
+    padding: 12px 18px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+canvas {
+    width: 100%;
+    max-width: 900px;
+    background: #83dff2;
+    border: 4px solid #55eaff;
+    border-radius: 12px;
+    display: block;
+    margin: auto;
+}
+
+.botones {
+    margin-top: 18px;
+}
+
+button {
+    background: #00bcd4;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 5px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #008ca5;
+    transform: scale(1.05);
+}
+
+#mensaje {
+    margin-top: 18px;
+    color: #a9f7ff;
+    font-weight: bold;
+    min-height: 24px;
+}
+
+/* Texto de ayuda para celular */
+.ayuda-controles {
+    margin-top: 14px;
+    color: #d6faff;
+    font-size: 14px;
+}
+
+/* Controles táctiles */
+.controles-moviles {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin: 12px auto 4px;
+    width: 100%;
+    max-width: 420px;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+button.control-movil {
+    width: 76px;
+    height: 64px;
+    padding: 8px;
+    margin: 0;
+    border: 3px solid #8af4ff;
+    border-radius: 18px;
+    background: linear-gradient(145deg, #00bcd4, #087cae);
+    box-shadow: 0 5px 0 #064b70;
+    font-size: 25px;
+    touch-action: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+button.control-movil:active {
+    transform: translateY(4px) scale(0.97);
+    box-shadow: 0 1px 0 #064b70;
+    background: #006f91;
+}
+
+button.boton-saltar {
+    width: 125px;
+    font-size: 16px;
+}
+
+/* Adaptación para teléfonos */
+@media (max-width: 600px) {
+
+    body {
+        align-items: flex-start;
+    }
+
+    .contenedor {
+        width: 100%;
+        padding: 14px 10px 20px;
+        border-radius: 0;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .informacion {
+        font-size: 13px;
+    }
+
+    canvas {
+        width: 100%;
+        height: auto;
+        border-width: 3px;
+    }
+
+    button {
+        padding: 10px 13px;
+    }
+
+    .controles-moviles {
+        gap: 12px;
+        margin-top: 16px;
+        padding: 4px 0 8px;
+    }
+
+    button.control-movil {
+        width: 72px;
+        height: 66px;
+        font-size: 24px;
+    }
+
+    button.boton-saltar {
+        width: 118px;
+        font-size: 15px;
+    }
+
+    .ayuda-controles {
+        font-size: 12px;
+    }
+}

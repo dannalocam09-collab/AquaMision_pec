@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaMisión: Cada gota cuenta</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>💧 AquaMisión</h1>
+        <p class="subtitulo">¡Cada gota cuenta! Cuida el agua y salva el planeta.</p>
+
+        <div class="informacion">
+            <div>❤️ Vidas: <span id="vidas">3</span></div>
+            <div>⭐ Puntos: <span id="puntos">0</span></div>
+            <div>⏱️ Tiempo: <span id="tiempo">60</span></div>
+            <div>🌎 Nivel: <span id="nivel">1</span></div>
+        </div>
+
+        <canvas id="juego" width="900" height="500"></canvas>
+
+        <div class="botones">
+            <button id="iniciar">Iniciar juego</button>
+            <button id="instrucciones">Instrucciones</button>
+            <button id="pausar">Pausar</button>
+        </div>
+
+        <p class="ayuda-controles">
+            Mantén presionados los botones para mover al personaje.
+        </p>
+
+        <div class="controles-moviles">
+            <button id="izquierda" class="control-movil">◀</button>
+            <button id="saltar" class="control-movil boton-saltar">
+                ⬆ SALTAR
+            </button>
+            <button id="derecha" class="control-movil">▶</button>
+        </div>
+
+        <p id="mensaje">Presiona "Iniciar juego" para comenzar.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
